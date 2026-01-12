@@ -115,6 +115,11 @@ export default function Portfolio() {
               desc: "A modern fitness website built with a clean UI, responsive layout, and smooth user experience.",
               link: "https://chippers-gym.netlify.app/",
             },
+            {
+              title: "Chaso",
+              desc: "A modern video platform UI inspired by YouTube, built with a clean and responsive design.",
+              link: "https://yt-project0.netlify.app/",
+            },
           ].map((project, i) => (
             <motion.div
               key={project.title}
