@@ -21,7 +21,7 @@ export default function Portfolio() {
           transition={{ delay: 0.1, duration: 0.6 }}
           className="mt-4 text-2xl md:text-3xl font-semibold"
         >
-         I am Usideme Williams
+          I am Usideme Williams
         </motion.h2>
 
         <motion.p
@@ -30,7 +30,7 @@ export default function Portfolio() {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="mt-4 text-lg text-slate-400 max-w-xl"
         >
-         A frontend Web Developer specializing in React, TypeScript, and Tailwind CSS.
+          A frontend Web Developer specializing in React, TypeScript, and Tailwind CSS.
         </motion.p>
       </section>
 
@@ -110,6 +110,11 @@ export default function Portfolio() {
               desc: "A responsive admin dashboard with charts, tables, and clean UI layout.",
               link: "https://admin-dashboard03.netlify.app/",
             },
+            {
+              title: "Chippers Gym Website",
+              desc: "A modern fitness website built with a clean UI, responsive layout, and smooth user experience.",
+              link: "https://chippers-gym.netlify.app/",
+            },
           ].map((project, i) => (
             <motion.div
               key={project.title}
@@ -163,11 +168,11 @@ export default function Portfolio() {
           </a>
 
           <a
-            href="mailto:usidemewilliams@gmail.com"
+            href="mailto:usidemewilliams69@gmail.com"
             className="inline-flex items-center gap-3 px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 transition font-medium"
           >
             <Mail />
-            usidemewilliams@gmail.com
+            usidemewilliams69@gmail.com
           </a>
         </div>
       </section>
